@@ -43,4 +43,4 @@ if ($user) {
     $u->bind_param('isi', $attempts, $lock, $user['id']);
     $u->execute();
 }
-redirect('index.php?error=1');
+redirect('index.php?error=1 ');

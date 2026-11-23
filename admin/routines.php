@@ -67,7 +67,7 @@ include __DIR__ . '/../includes/header.php';
 <form method="POST" class="card">
   <?= csrf_field() ?><input type="hidden" name="action" value="add">
   <div class="row">
-    <div><label>Course Name</label><input name="course_name"></div>
+    <div><label>Course Name</label><input name="course__name"></div>
     <div><label>Course Code</label><input name="new_code" placeholder="CSE-301"></div>
     <div><label>Semester</label><input name="new_semester" placeholder="3rd"></div>
     <div><label>Day</label><select name="day"><?php foreach ($days as $d): ?><option><?= $d ?></option><?php endforeach; ?></select></div>
@@ -76,7 +76,7 @@ include __DIR__ . '/../includes/header.php';
     <div><label>Room</label><input name="room"></div>
     <div><button type="submit">Add</button></div>
   </div>
-</form>
+</form> 
 
 <table>
 <tr><th>Sem</th><th>Course</th><th>Day</th><th>Time</th><th>Room</th><th></th></tr>
